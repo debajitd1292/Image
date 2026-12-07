@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050608">
+  <meta name="description" content="An interactive particle portrait and typography experience.">
+  <title>Living Particle Portrait</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Living Particle Portrait home">
+        <span class="brand-mark">◉</span>
+        <span>LIVING<span class="brand-light"> / PARTICLES</span></span>
+      </a>
+      <span class="hint" id="hint">MOVE YOUR CURSOR · TOUCH THE CANVAS</span>
+    </header>
+
+    <section class="stage-wrap" aria-label="Interactive particle canvas">
+      <canvas id="art" aria-label="Interactive portrait and text particle artwork"></canvas>
+      <div class="stage-message" id="stageMessage" aria-live="polite">Loading experience…</div>
+      <div class="stage-caption">
+        <span id="modeCaption">PORTRAIT</span>
+        <span class="caption-dot"></span>
+        <span id="styleCaption">DOT MATRIX</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Artwork controls">
+      <div class="control-row primary-controls">
+        <div class="segmented" role="group" aria-label="Display mode">
+          <button class="active" data-mode="portrait">Portrait</button>
+          <button data-mode="text">Text</button>
+          <button data-mode="both">Both</button>
+        </div>
+        <div class="segmented" role="group" aria-label="Particle style">
+          <button class="active" data-style="dots">Dots</button>
+          <button data-style="ascii">ASCII</button>
+        </div>
+      </div>
+
+      <div class="sliders">
+        <label class="slider-control">
+          <span>PARTICLE SIZE <output id="sizeValue">1.7</output></span>
+          <input id="particleSize" type="range" min="0.7" max="3.8" step="0.1" value="1.7">
+        </label>
+        <label class="slider-control">
+          <span>DENSITY <output id="densityValue">5</output></span>
+          <input id="density" type="range" min="3" max="11" step="1" value="5">
+        </label>
+        <label class="slider-control">
+          <span>INTERACTION <output id="forceValue">1.0×</output></span>
+          <input id="force" type="range" min="0.3" max="2.5" step="0.1" value="1">
+        </label>
+      </div>
+      <div class="footer-row">
+        <span id="textStatus">MESSAGE LOADING</span>
+        <button id="resetButton" class="reset-button" type="button">RESET PARTICLES ↗</button>
+      </div>
+    </section>
+    <footer>MADE OF PARTICLES <span>—</span> BUILT FOR THE CURIOUS</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
