@@ -9,7 +9,7 @@
   const textStatus = document.getElementById("textStatus");
 
   const CONFIG = {
-    image: "assets/portrait.svg",
+    image: "assets/portrait.jpg",
     text: "message.txt",
     maxParticles: 15000,
     mobileMaxParticles: 8500,
